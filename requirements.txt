@@ -1,0 +1,11 @@
+# langchain
+# langchain-groq
+# streamlit
+# # dotenv
+langchain
+langchain-core
+langchain-classic
+streamlit
+langchain-google-genai
+dotenv
+langsmith
