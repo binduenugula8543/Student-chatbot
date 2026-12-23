@@ -19,7 +19,7 @@ The chatbot is designed to provide student-friendly explanations related to Pyth
 
 - Python
 - Streamlit
-- Google Gemini (Gemini 2.5 Flash)
+- Google Gemini (Gemini 3.5 Flash-lite)
 - LangChain
 - Python-dotenv
 
